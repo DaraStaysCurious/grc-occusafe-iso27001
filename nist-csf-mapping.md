@@ -190,7 +190,7 @@ expectations to customers during an outage.
 | Function | Priority action | Why |
 |----------|----------------|-----|
 | Govern | Establish information security policy framework | Nothing else can be formalized without policies |
-| Identify | Establish vulnerability management program (roadmap #14) and repeat this risk assessment on a recurring cycle under the internal audit function (roadmap #33) |
+| Identify | Establish vulnerability management program (roadmap #14) and repeat this risk assessment on a recurring cycle under the internal audit function (roadmap #33) | New weaknesses go unnoticed if risks are assessed only once |
 | Protect | Implement role-based access controls at data level | Closes a critical ISO 27001 gap and a HIPAA Technical safeguard gap with one fix |
 | Detect | Implement centralized log management and alerting | OccuSafe currently cannot detect incidents in progress |
 | Respond | Develop and test incident response plan | Breach notification obligations (including HIPAA where applicable) cannot be met without it |

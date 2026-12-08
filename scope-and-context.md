@@ -4,6 +4,11 @@
 
 ---
 
+> **Note:** OccuSafe Technologies is a fictional company. Its people, interviews,
+> incident history and business figures are invented for this case study.
+> Workday, ADP and BambooHR are real vendors; their integration with OccuSafe
+> is part of the scenario.
+
 ## Table of Contents
 - [Company Profile](#company-profile)
 - [Assessment Scope](#assessment-scope)
