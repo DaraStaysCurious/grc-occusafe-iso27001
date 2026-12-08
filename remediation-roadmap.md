@@ -22,7 +22,7 @@ three phases — Immediate, Short Term, and Medium Term — against
 a 12-month ISO 27001 certification timeline.
 
 38 findings require remediation. 12 are critical. All 12 critical
-findings must be resolved before Phase 2 closes.
+findings must be resolved within 30 days.
 
 **Remediation summary:**
 
@@ -57,7 +57,7 @@ Note: a roadmap finding is rated by the severity of the specific gap it closes. 
 ## Phase 1 — Immediate Actions
 ### 0–30 Days — Stop the Bleeding
 
-**12 critical findings. All must be resolved before Phase 2 closes.**
+**12 critical findings. All must be resolved within 30 days.**
 
 | # | Finding | Owner | Effort | Frameworks closed |
 |---|---------|-------|--------|------------------|
