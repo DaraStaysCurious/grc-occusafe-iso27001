@@ -136,6 +136,12 @@ immediately visible and trigger immediate response.
 
 **Risks scored using Likelihood × Exposure × Impact:**
 
+**How the level is set:** each rating converts to points
+(Very Low = 1, Low = 2, Moderate = 3, High = 6, Very High = 10).
+Likelihood, Exposure and Impact points are multiplied.
+180 or more is Very High, 100–179 is High, 30–99 is Moderate,
+and under 30 is Low.
+
 | Risk | Likelihood | Exposure | Impact | Risk Level |
 |------|-----------|---------|--------|-----------|
 | Record alteration — no audit trail | High | High | Very High | **Very High** |
